@@ -35,7 +35,7 @@ PyYAML==6.0.3
 requests==2.33.1
 rq==2.7.0
 social-auth-app-django==5.7.0
-social-auth-core==4.8.5
+social-auth-core==6.2.0
 sorl-thumbnail==13.0.0
 strawberry-graphql==0.314.3
 strawberry-graphql-django==0.82.1
